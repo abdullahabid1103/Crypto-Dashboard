@@ -77,6 +77,4 @@ The styling can be easily customized by modifying:
 - Animation timings and effects
 - Responsive breakpoints
 
-## 📄 License
 
-This project is open source and available under the MIT License.
